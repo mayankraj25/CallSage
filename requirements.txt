@@ -1,0 +1,9 @@
+streamlit
+whisper
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+transformers
+torch
+dotenv
